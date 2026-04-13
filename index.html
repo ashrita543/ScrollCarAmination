@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Drive Animation</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="hero">
+      <div class="metrics-container">
+        <div class="metrics-row metrics-row--top">
+          <article class="metric metric--primary" id="metric1">
+            <strong>58%</strong>
+            <p>Increase in pick up point use</p>
+          </article>
+          <article class="metric metric--dark" id="metric3">
+            <strong>27%</strong>
+            <p>Increase in pick up point use</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual-wrap">
+        <div class="road" id="road">
+          <div class="road-text">
+            <h1 class="headline" aria-label="WELCOME ITZFIZZ" id="headlineDisplay">
+              <span class="partial">WELCOM</span><span class="full">E ITZFIZZ</span>
+            </h1>
+          </div>
+          <div class="lane-markers"></div>
+        </div>
+        <img src="car.svg" alt="Orange sports car" class="hero-car" id="heroCar" />
+      </div>
+
+      <div class="metrics-container">
+        <div class="metrics-row metrics-row--bottom">
+          <article class="metric metric--blue" id="metric2">
+            <strong>23%</strong>
+            <p>Decreased in customer phone calls</p>
+          </article>
+          <article class="metric metric--orange" id="metric4">
+            <strong>40%</strong>
+            <p>Decreased in customer phone calls</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

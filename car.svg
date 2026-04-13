@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280">
+  <defs>
+    <linearGradient id="bodyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9628" />
+      <stop offset="100%" stop-color="#ff6e14" />
+    </linearGradient>
+    <linearGradient id="glassGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7bbfe6" />
+      <stop offset="100%" stop-color="#3a83b6" />
+    </linearGradient>
+  </defs>
+  <rect x="60" y="120" width="680" height="110" rx="48" fill="#111" opacity="0.25" />
+  <path d="M110 160 C120 118 160 90 235 90 H565 C640 90 680 118 690 160 L700 180 C710 210 700 230 680 230 H120 C100 230 90 210 100 180 Z" fill="url(#bodyGradient)" />
+  <path d="M175 120 C205 92 250 80 310 80 H490 C550 80 595 92 625 120 L635 145 C640 158 637 178 625 185 H175 C160 178 155 158 160 145 Z" fill="url(#glassGradient)" />
+  <path d="M160 170 H220 C230 170 238 178 238 188 V204 C238 214 230 222 220 222 H160 C150 222 142 214 142 204 V188 C142 178 150 170 160 170 Z" fill="#282828" />
+  <path d="M560 170 H620 C630 170 638 178 638 188 V204 C638 214 630 222 620 222 H560 C550 222 542 214 542 204 V188 C542 178 550 170 560 170 Z" fill="#282828" />
+  <circle cx="195" cy="240" r="32" fill="#111" />
+  <circle cx="195" cy="240" r="18" fill="#666" />
+  <circle cx="605" cy="240" r="32" fill="#111" />
+  <circle cx="605" cy="240" r="18" fill="#666" />
+  <path d="M140 130 Q190 100 255 100" stroke="#1f1f1f" stroke-width="16" fill="none" stroke-linecap="round" />
+  <path d="M540 100 Q605 100 660 130" stroke="#1f1f1f" stroke-width="16" fill="none" stroke-linecap="round" />
+</svg>
